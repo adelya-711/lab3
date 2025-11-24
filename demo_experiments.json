@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2025-11-22T11:03:47.856228",
+    "experiment_name": "Random Forest_demo",
+    "model_name": "Random Forest",
+    "hyperparams": {
+      "n_estimators": 200,
+      "min_samples_split": 2,
+      "min_samples_leaf": 2,
+      "max_depth": null
+    },
+    "metrics": {
+      "accuracy": 0.885,
+      "precision": 0.8844460014012612,
+      "recall": 0.8854877559213168,
+      "f1": 0.8847666524712543,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0,
+      "log_loss": 0.3215157700523355,
+      "classification_report": {
+        "0": {
+          "precision": 0.9029126213592233,
+          "recall": 0.8773584905660378,
+          "f1-score": 0.8899521531100478,
+          "support": 106.0
+        },
+        "1": {
+          "precision": 0.865979381443299,
+          "recall": 0.8936170212765957,
+          "f1-score": 0.8795811518324608,
+          "support": 94.0
+        },
+        "accuracy": 0.885,
+        "macro avg": {
+          "precision": 0.8844460014012612,
+          "recall": 0.8854877559213168,
+          "f1-score": 0.8847666524712543,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8855539985987388,
+          "recall": 0.885,
+          "f1-score": 0.8850777825095818,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          93,
+          13
+        ],
+        [
+          10,
+          84
+        ]
+      ]
+    },
+    "feature_importance": null
+  },
+  {
+    "timestamp": "2025-11-22T11:03:47.919262",
+    "experiment_name": "SVM_demo",
+    "model_name": "SVM",
+    "hyperparams": {},
+    "metrics": {
+      "accuracy": 0.935,
+      "precision": 0.9347434743474348,
+      "recall": 0.9362705740666399,
+      "f1": 0.9349202773397411,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0,
+      "log_loss": 0.15883849586063403,
+      "classification_report": {
+        "0": {
+          "precision": 0.9603960396039604,
+          "recall": 0.9150943396226415,
+          "f1-score": 0.9371980676328503,
+          "support": 106.0
+        },
+        "1": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9574468085106383,
+          "f1-score": 0.9326424870466321,
+          "support": 94.0
+        },
+        "accuracy": 0.935,
+        "macro avg": {
+          "precision": 0.9347434743474348,
+          "recall": 0.9362705740666399,
+          "f1-score": 0.9349202773397411,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.9362826282628263,
+          "recall": 0.935,
+          "f1-score": 0.9350569447573278,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          97,
+          9
+        ],
+        [
+          4,
+          90
+        ]
+      ]
+    },
+    "feature_importance": null
+  },
+  {
+    "timestamp": "2025-11-22T11:03:47.972239",
+    "experiment_name": "Logistic Regression_demo",
+    "model_name": "Logistic Regression",
+    "hyperparams": {},
+    "metrics": {
+      "accuracy": 0.825,
+      "precision": 0.8244900010049241,
+      "recall": 0.8240666399036531,
+      "f1": 0.8242574878863197,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0,
+      "log_loss": 0.3701291583321576,
+      "classification_report": {
+        "0": {
+          "precision": 0.8317757009345794,
+          "recall": 0.839622641509434,
+          "f1-score": 0.8356807511737089,
+          "support": 106.0
+        },
+        "1": {
+          "precision": 0.8172043010752689,
+          "recall": 0.8085106382978723,
+          "f1-score": 0.8128342245989305,
+          "support": 94.0
+        },
+        "accuracy": 0.825,
+        "macro avg": {
+          "precision": 0.8244900010049241,
+          "recall": 0.8240666399036531,
+          "f1-score": 0.8242574878863197,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8249271430007035,
+          "recall": 0.825,
+          "f1-score": 0.824942883683563,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          89,
+          17
+        ],
+        [
+          18,
+          76
+        ]
+      ]
+    },
+    "feature_importance": null
+  }
+]
